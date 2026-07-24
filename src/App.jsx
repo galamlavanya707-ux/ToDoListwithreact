@@ -1,21 +1,10 @@
-import {BrowserRouter,Routes,Route } from "react-router-dom";
-import Signup from "./Components/Signup.jsx";
-//import Header from "./Header.jsx";
-import AddTransaction from "./Components/AddTransaction.jsx";
-//import ToDOList from "./ToDoList";
+import ToDOList from "./project2/ToDoList.jsx";
 function App() {
    
     return(
-      <>  
+      <ToDOList/>  
    
-   <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Signup/>}/>
-            <Route path="/AddTransaction" element={<AddTransaction/>}/>
-        </Routes>
-    </BrowserRouter>
-      
-      </>
     );       
   }
 export default App;
+
